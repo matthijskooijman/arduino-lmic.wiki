@@ -1,8 +1,8 @@
 Welcome to the arduino-lmic wiki!
 
-This is howto connect your Arduino Uno with a hoperf rfm92 / rfm95 > compatable Semtech sx1272 / sx1276.
+This is howto connect your Arduino Uno with a Semtech sx1272 / sx1276 (compatable with hoperf rfm92 / rfm95). 
 
-Howto connect a hoperf rfm92 or rfm95 with a Arduino Uno?
+Howto connect a it with a Arduino Uno?
 
 Connect your Arduino Uno (**3.3 Volt**) to the pins:
 - dio0      > 4
