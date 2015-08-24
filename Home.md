@@ -19,9 +19,9 @@ Connect your Arduino Uno (**3.3 Volt**) to the pins:
 You need to change some settings in the library, see issues.
 
 # Setting your Arduino software
-Please be sure to have the latest Arduino build (HOURLY BUILDS) https://www.arduino.cc/en/Main/Software (Arduino 1.6.5 will not be able to compile)
+Please be sure to have the latest [Arduino build (HOURLY BUILDS)](https://www.arduino.cc/en/Main/Software) (Arduino 1.6.5 will not be able to compile)
 
 
 # LoRaWAN
 For now we were not able to connect it to a LoRaWAN device :(. 
-If you will try to connect it, be sure to undo this [url=https://github.com/matthijskooijman/arduino-lmic/commit/7561aa74c6f3c54b05968df17ee5f3cd3dd71bad]commit[/url]
+If you will try to connect it, be sure to undo this [commit](https://github.com/matthijskooijman/arduino-lmic/commit/7561aa74c6f3c54b05968df17ee5f3cd3dd71bad)
