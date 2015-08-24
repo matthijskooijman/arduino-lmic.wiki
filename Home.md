@@ -16,6 +16,7 @@ Connect your Arduino Uno (**3.3 Volt**) to the pins:
 - 3.3 volt  > 3.3 volt Arduino, don't connect to 5 volt! i'm warning you...
 
 **Note for the rfm95 / sx1276:**
+
 You need to change some settings in the library, see issues.
 
 # Setting your Arduino software
