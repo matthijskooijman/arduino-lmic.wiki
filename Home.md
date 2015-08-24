@@ -1,4 +1,4 @@
-Welcome to the arduino-lmic wiki!
+# Howto connect your arduino with a sx1272 / sx1276 
 
 This is howto connect your Arduino Uno with a Semtech sx1272 / sx1276 (compatable with hoperf rfm92 / rfm95). 
 
@@ -15,5 +15,8 @@ Connect your Arduino Uno (**3.3 Volt**) to the pins:
 - gnd       > gnd
 - 3.3 volt  > 3.3 volt Arduino, don't connect to 5 volt! i'm warning you...
 
-Note for the rfm95 / sx1276:
+**Note for the rfm95 / sx1276:**
 You need to change some settings in the library, see issues.
+
+# Setting your Arduino software
+Please be sure to have the latest Arduino build (HOURLY BUILDS) https://www.arduino.cc/en/Main/Software (Arduino 1.6.5 will not be able to compile)
