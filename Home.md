@@ -9,6 +9,7 @@ Connect your Arduino Uno (**3.3 Volt**) to the pins:
 - dio1      > 5
 - dio2      > 7
 - (n)ss     > 10
+- rst       > 9
 - mosi      > 11
 - miso      > 12
 - clk       > 13
