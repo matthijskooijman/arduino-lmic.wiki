@@ -5,9 +5,9 @@ This is howto connect your Arduino Uno with a Semtech sx1272 / sx1276 (compatabl
 Howto connect a it with a Arduino Uno?
 
 Connect your Arduino Uno (**3.3 Volt**) to the pins:
-- dio0      > 4
+- dio0      > 2
 - dio1      > 5
-- dio2      > 7
+- dio2      > 6
 - (n)ss     > 10
 - rst       > 9
 - mosi      > 11
